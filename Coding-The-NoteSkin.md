@@ -113,7 +113,7 @@ Now go to the bottom section until you see the `Previews` now look at the funny 
 ## Coding the Selection
 I hope you understand that section above it anyways scroll up until you see `if Activate == true and Answer == false then` now copy this. Before you copying the code remove `end` and also above the code replace `NoteskinBF = 0;` or `NoteskinDAD = 0;` with **4** also the Preview you edited replace the numbers on the **BF Section** to 1-5 and the **DAD Section** with 6-10 and it should look like this
 
--- Bf Section --
+-- BF Section --
 ```
         elseif NoteskinBF == 4 and getPropertyFromClass('flixel.FlxG', 'keys.justPressed.T') then  
             NoteskinBF = 0;
@@ -132,16 +132,46 @@ I hope you understand that section above it anyways scroll up until you see `if 
         end
 ```
 
-
 <img width="1040" alt="Screen Shot 2022-04-24 at 7 09 53 PM" src="https://user-images.githubusercontent.com/101881784/164973588-0579fbd0-00ae-4542-8121-fa251e3fd12f.png">
 
 <img width="1039" alt="Screen Shot 2022-04-24 at 7 10 24 PM" src="https://user-images.githubusercontent.com/101881784/164973603-c3097de5-1d85-4408-8eba-f356b5e4cadd.png">
 
+Also go to below the **BF Section** and **DAD Section** and add both of this 
+
+`or NoteskinBF == 4 ` and `or NoteskinDAD == 4 ` since were not adding a custom NoteSplashes we add the normal Splashes
+
+<img width="512" alt="Screen Shot 2022-04-24 at 7 16 04 PM" src="https://user-images.githubusercontent.com/101881784/164973793-a987832a-7d24-412f-a522-5f1fb2809886.png">
+
+<img width="471" alt="Screen Shot 2022-04-24 at 7 16 13 PM" src="https://user-images.githubusercontent.com/101881784/164973795-2dae5924-6442-4866-ba75-b1de8e719c45.png">
 
 
+## Precaching and Removing 
+Now the last part, lets do precaching first scroll up until you see **Precaching Section** and copy this, for performance
+```
+    precacheImage('noteskin/HDNOTE_assets')
+```
+```
+    precacheImage('noteseen/HD notes')
+```
 
+<img width="342" alt="Screen Shot 2022-04-24 at 7 19 10 PM" src="https://user-images.githubusercontent.com/101881784/164973899-60e1d655-f24c-4e9f-b2c6-4c194414595f.png">
 
+Now then scroll down until you see `if curBeat == 4 then` copy this
+```
+        removeLuaSprite('preview4', true);
+```
+```
+        removeLuaSprite('preview4DAD', true);
+```
 
+<img width="338" alt="Screen Shot 2022-04-24 at 7 21 46 PM" src="https://user-images.githubusercontent.com/101881784/164973991-76bd0df0-941a-4704-8a29-d9a36f9f7011.png">
+
+## Final Result
+Now you done this tutorial the final product will look like this
+
+<img width="1440" alt="Screen Shot 2022-04-24 at 7 23 17 PM" src="https://user-images.githubusercontent.com/101881784/164974071-c40a3577-67ee-4372-ad28-d4ceb9a70bb1.png">
+
+<img width="1440" alt="Screen Shot 2022-04-24 at 7 24 10 PM" src="https://user-images.githubusercontent.com/101881784/164974074-1313e380-284c-4152-91ea-27b68b5705a7.png">
 
 # PixelSkin
 Coming soon
