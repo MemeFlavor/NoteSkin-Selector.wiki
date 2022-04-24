@@ -19,6 +19,8 @@ _Note: Not the Colored Notes, Ghost Hit, or Hit_
 
 ![HD notes](https://user-images.githubusercontent.com/101881784/164966959-ae3f88fb-28f2-4bac-9191-c77d667e4f2b.png)
 
+***
+
 If you done this put it in the notepreview folder. 
 
 # Pixel Preview
