@@ -79,5 +79,69 @@ Now go to **Note Strums Section** and copy this again
 
 # Preview Table
 
+Now go to the bottom section until you see the `Previews` now look at the funny numbers before editing it copy this. The line of this code `setProperty('preview4.visible', false)` and copy it on the **BF Section** not the **DAD Section** if it's `setProperty('previewDAD4.visible', false)` you can put it. Also put it above the `setTextString('Note', "NoteSkin: Normal")`. Now if you put it in, change the numbers if i dunno how to explain here how it look like.
+
+-- BF Section --
+```
+    [4] = function()
+        setTextString('Note', "NoteSkin: HD")
+
+        setProperty('preview0.visible', false)
+        setProperty('preview1.visible', false)
+        setProperty('preview2.visible', false)
+        setProperty('preview3.visible', false)
+        setProperty('preview4.visible', true)
+    end, 
+```
+-- DAD Section --
+```
+    [9] = function()
+        setTextString('NoteDAD', "NoteSkin: HD")
+
+        setProperty('previewDAD0.visible', false)
+        setProperty('previewDAD1.visible', false)
+        setProperty('previewDAD2.visible', false)
+        setProperty('previewDAD3.visible', false)
+        setProperty('previewDAD4.visible', true)
+    end, 
+```
+
+<img width="1040" alt="Screen Shot 2022-04-24 at 6 58 12 PM" src="https://user-images.githubusercontent.com/101881784/164973166-a80a8ea4-a248-4c8e-bea9-a755253801a7.png">
+
+<img width="1040" alt="Screen Shot 2022-04-24 at 6 59 14 PM" src="https://user-images.githubusercontent.com/101881784/164973216-bfa0a6ba-70b1-4e69-bbb8-d11de3018e15.png">
+
+## Coding the Selection
+I hope you understand that section above it anyways scroll up until you see `if Activate == true and Answer == false then` now copy this. Before you copying the code remove `end` and also above the code replace `NoteskinBF = 0;` or `NoteskinDAD = 0;` with **4** also the Preview you edited replace the numbers on the **BF Section** to 1-5 and the **DAD Section** with 6-10 and it should look like this
+
+-- Bf Section --
+```
+        elseif NoteskinBF == 4 and getPropertyFromClass('flixel.FlxG', 'keys.justPressed.T') then  
+            NoteskinBF = 0;
+            Previews[5]()
+
+            playSound('scrollMenu', 0.5, false)
+        end   
+```
+-- DAD Section --
+```
+        elseif NoteskinDAD == 4 and getPropertyFromClass('flixel.FlxG', 'keys.justPressed.F') then  
+            NoteskinDAD = 0;
+            Previews[10]()
+
+            playSound('scrollMenu', 0.5, false)
+        end
+```
+
+
+<img width="1040" alt="Screen Shot 2022-04-24 at 7 09 53 PM" src="https://user-images.githubusercontent.com/101881784/164973588-0579fbd0-00ae-4542-8121-fa251e3fd12f.png">
+
+<img width="1039" alt="Screen Shot 2022-04-24 at 7 10 24 PM" src="https://user-images.githubusercontent.com/101881784/164973603-c3097de5-1d85-4408-8eba-f356b5e4cadd.png">
+
+
+
+
+
+
+
 # PixelSkin
 Coming soon
