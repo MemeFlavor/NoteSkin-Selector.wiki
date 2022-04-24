@@ -8,7 +8,7 @@
 Before doing this tutorial you should test if the NoteSkin you downloaded works. By putting the NoteSkin you downloaded on images folder
 and going to song then you press 7 and type the NoteSkin named. If there's something wrong with it choose another NoteSkin, if it's not you can continued. 
 
-# NoteSkin
+# Note Preview
 Before you start the coding the NoteSkin you must before choose the NoteSkin you want. Here's an example [HD Notes](https://gamebanana.com/mods/329070) by **Tails Craft** (Very cool notes btw) Also put the NoteSkin you downloaded in the noteskin folder .Now that you downloaded the NoteSkin you want download this 
 [NoteSkin Template.](https://github.com/Meme1079/NoteSkin-Selector/files/8549245/normal.notes.png.zip)
 
