@@ -21,6 +21,9 @@ _Note: Not the Colored Notes, Ghost Hit, or Hit_
 
 If you done this put it in the notepreview folder. 
 
+# Pixel Preview
+Coming soon
+
 
 
 
