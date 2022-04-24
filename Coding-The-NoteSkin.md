@@ -77,7 +77,7 @@ Now go to **Note Strums Section** and copy this again
 ```
 <img width="1040" alt="Screen Shot 2022-04-24 at 5 50 48 PM" src="https://user-images.githubusercontent.com/101881784/164970719-ae550418-94ec-4e51-933f-994e09e649b9.png">
 
-# Preview Table
+## Preview Table
 
 Now go to the bottom section until you see the `Previews` now look at the funny numbers before editing it copy this. The line of this code `setProperty('preview4.visible', false)` and copy it on the **BF Section** not the **DAD Section** if it's `setProperty('previewDAD4.visible', false)` you can put it. Also put it above the `setTextString('Note', "NoteSkin: Normal")`. Now if you put it in, change the numbers if i dunno how to explain here how it look like.
 
