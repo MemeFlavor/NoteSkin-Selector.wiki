@@ -21,7 +21,11 @@ Scroll down until you see the **Note Preview Section** now copy this code it wil
 ```
 Also I I've mentioned on the (Note) Please organized your code so you wont be confused I i've to warn you two time for this also it should look like this
 
+***
+
 <img width="1040" alt="Screen Shot 2022-04-24 at 6 00 01 PM" src="https://user-images.githubusercontent.com/101881784/164971114-6b68231f-b4cb-412e-ae55-3e3dbfed5981.png">
+
+***
 
 Now go to the **Visibility Section** and copy this code. Very simple code and makes this invisible the HD Notes Preview.
 ```
@@ -30,15 +34,23 @@ Now go to the **Visibility Section** and copy this code. Very simple code and ma
 ```
     setProperty('previewDAD4.visible', false)
 ```
+***
+
 <img width="1039" alt="Screen Shot 2022-04-24 at 6 04 27 PM" src="https://user-images.githubusercontent.com/101881784/164971263-b3877862-23ba-44ae-88eb-e8fc6f197c85.png">
 
+***
+
 If you done that go **Pixel Note Section** on the `if getPropertyFromClass('flixel.FlxG', 'keys.justPressed.P') then` and the `elseif getPropertyFromClass('flixel.FlxG', 'keys.justPressed.K') and Answer == semifalse then` also the `if Answer == true then` copy it again to make invisible on Pixel Mode 
+
+***
 
 <img width="1040" alt="Screen Shot 2022-04-24 at 6 11 07 PM" src="https://user-images.githubusercontent.com/101881784/164971534-dd66227c-62e2-4068-bbb5-83d1fd3f382d.png">
 
 <img width="1040" alt="Screen Shot 2022-04-24 at 6 12 13 PM" src="https://user-images.githubusercontent.com/101881784/164971576-a3a2e950-5b4a-4d70-81e8-a0dde8dbabd6.png">
 
 <img width="1040" alt="Screen Shot 2022-04-24 at 6 14 47 PM" src="https://user-images.githubusercontent.com/101881784/164971663-2beb6f23-f671-425d-99e6-4c4961dc6080.png">
+
+***
 
 ## Adding the NoteSkins Strums And Texture
 Open the NoteSkin Selector.lua file now don't do anything stupid or it might break the code just follow this. Go to **Note Skins Section** and copy both of this code. Before you copy the code there different section of the code now if you see `if getPropertyFromGroup('notes', i, 'mustPress') then` place the BF section there and if you see `elseif not getPropertyFromGroup('notes', i, 'mustPress') then` place the DAD section there. 
@@ -62,7 +74,11 @@ Why? because the `if getPropertyFromGroup('notes', i, 'mustPress') then` code on
 
 If you done this the code should look like this 
 
+***
+
 <img width="1040" alt="Screen Shot 2022-04-24 at 5 47 11 PM" src="https://user-images.githubusercontent.com/101881784/164970554-de0a172d-675e-4a96-b6e7-00f52ab142c9.png">
+
+***
 
 Now go to **Note Strums Section** and copy this again 
 ```
@@ -75,7 +91,12 @@ Now go to **Note Strums Section** and copy this again
                 setPropertyFromGroup('opponentStrums', i, 'texture', 'noteskin/HDNOTE_assets');   
             end
 ```
+
+***
+
 <img width="1040" alt="Screen Shot 2022-04-24 at 5 50 48 PM" src="https://user-images.githubusercontent.com/101881784/164970719-ae550418-94ec-4e51-933f-994e09e649b9.png">
+
+***
 
 ## Preview Table
 
@@ -106,9 +127,13 @@ Now go to the bottom section until you see the `Previews` now look at the funny 
     end, 
 ```
 
+***
+
 <img width="1040" alt="Screen Shot 2022-04-24 at 6 58 12 PM" src="https://user-images.githubusercontent.com/101881784/164973166-a80a8ea4-a248-4c8e-bea9-a755253801a7.png">
 
 <img width="1040" alt="Screen Shot 2022-04-24 at 6 59 14 PM" src="https://user-images.githubusercontent.com/101881784/164973216-bfa0a6ba-70b1-4e69-bbb8-d11de3018e15.png">
+
+***
 
 ## Coding the Selection
 I hope you understand that section above it anyways scroll up until you see `if Activate == true and Answer == false then` now copy this. Before you copying the code remove `end` and also above the code replace `NoteskinBF = 0;` or `NoteskinDAD = 0;` with **4** also the Preview you edited replace the numbers on the **BF Section** to 1-5 and the **DAD Section** with 6-10 and it should look like this
@@ -132,17 +157,25 @@ I hope you understand that section above it anyways scroll up until you see `if 
         end
 ```
 
+***
+
 <img width="1040" alt="Screen Shot 2022-04-24 at 7 09 53 PM" src="https://user-images.githubusercontent.com/101881784/164973588-0579fbd0-00ae-4542-8121-fa251e3fd12f.png">
 
 <img width="1039" alt="Screen Shot 2022-04-24 at 7 10 24 PM" src="https://user-images.githubusercontent.com/101881784/164973603-c3097de5-1d85-4408-8eba-f356b5e4cadd.png">
+
+***
 
 Also go to below the **BF Section** and **DAD Section** and add both of this 
 
 `or NoteskinBF == 4 ` and `or NoteskinDAD == 4 ` since were not adding a custom NoteSplashes we add the normal Splashes
 
+***
+
 <img width="512" alt="Screen Shot 2022-04-24 at 7 16 04 PM" src="https://user-images.githubusercontent.com/101881784/164973793-a987832a-7d24-412f-a522-5f1fb2809886.png">
 
 <img width="471" alt="Screen Shot 2022-04-24 at 7 16 13 PM" src="https://user-images.githubusercontent.com/101881784/164973795-2dae5924-6442-4866-ba75-b1de8e719c45.png">
+
+***
 
 
 ## Precaching and Removing 
@@ -154,7 +187,11 @@ Now the last part, lets do precaching first scroll up until you see **Precaching
     precacheImage('noteseen/HD notes')
 ```
 
+***
+
 <img width="342" alt="Screen Shot 2022-04-24 at 7 19 10 PM" src="https://user-images.githubusercontent.com/101881784/164973899-60e1d655-f24c-4e9f-b2c6-4c194414595f.png">
+
+***
 
 Now then scroll down until you see `if curBeat == 4 then` copy this
 ```
@@ -169,9 +206,13 @@ Now then scroll down until you see `if curBeat == 4 then` copy this
 ## Final Result
 Now you done this tutorial the final product will look like this
 
+***
+
 <img width="1440" alt="Screen Shot 2022-04-24 at 7 23 17 PM" src="https://user-images.githubusercontent.com/101881784/164974071-c40a3577-67ee-4372-ad28-d4ceb9a70bb1.png">
 
 <img width="1440" alt="Screen Shot 2022-04-24 at 7 24 10 PM" src="https://user-images.githubusercontent.com/101881784/164974074-1313e380-284c-4152-91ea-27b68b5705a7.png">
+
+***
 
 # PixelSkin
 Coming soon
