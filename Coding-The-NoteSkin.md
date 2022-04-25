@@ -214,5 +214,9 @@ Now you've finish this tutorial the final product will look like this
 
 ***
 
+Also here's the script of the tutorial, if you got something wrong or whatever :trollface:
+
+[NoteSkin Selector (Note)](https://github.com/Meme1079/NoteSkin-Selector/files/8552693/NoteSkin.Selector.Note.lua.zip)
+
 # PixelSkin
 Coming soon
