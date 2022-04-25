@@ -2,10 +2,12 @@
 
 Where you can find some epic tutorials 
 
-### Don't know how to code in Psych Engine lua? go here!
+### Recommended Tutorials
+- [Adding the Note Preview](https://github.com/Meme1079/NoteSkin-Selector/wiki/Adding-the-Note-Preview) 
+- [Coding the NoteSkin](https://github.com/Meme1079/NoteSkin-Selector/wiki/Coding-The-NoteSkin)
 
-[Psych Wiki](https://github.com/ShadowMario/FNF-PsychEngine/wiki)
+### Don't know how to code in Psych Engine lua?
+- [Psych Wiki](https://github.com/ShadowMario/FNF-PsychEngine/wiki)
 
 ### Need help?
-
-Go to issue tab lol
+- [Issue](https://github.com/Meme1079/NoteSkin-Selector/issues)
