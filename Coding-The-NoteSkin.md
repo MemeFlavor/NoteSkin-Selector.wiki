@@ -204,7 +204,7 @@ Now then scroll down until you see `if curBeat == 4 then` copy this
 <img width="338" alt="Screen Shot 2022-04-24 at 7 21 46 PM" src="https://user-images.githubusercontent.com/101881784/164973991-76bd0df0-941a-4704-8a29-d9a36f9f7011.png">
 
 ## Final Result
-Now you done this tutorial the final product will look like this
+Now you've finish this tutorial the final product will look like this
 
 ***
 
