@@ -2,7 +2,7 @@
 
 - A NoteSkin you want
 - GIMP or Photoshop
-- NoteSkin Selector (duh)
+- NoteSkin Selector Script (duh)
 
 # _Note_
 Before doing this tutorial you should test if the NoteSkin you downloaded works. By putting the NoteSkin you downloaded on images folder
