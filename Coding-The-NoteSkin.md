@@ -1,5 +1,5 @@
 # _Note_
-Read this Tutorial **CAREFULLY** also download VSCode or other Programing Languages to make coding easier, also if you don't how the functions or commands go here [Psych Wiki](https://github.com/ShadowMario/FNF-PsychEngine/wiki/Lua-Script-API). And organized your code also **CHECK YOUR SPELLING WHEN CODING** it will not works with that read the Tutorial.
+Read this Tutorial **CAREFULLY** also download VSCode or other Programing Languages to make coding easier, also also if you don't how the functions or commands go here [Psych Wiki](https://github.com/ShadowMario/FNF-PsychEngine/wiki/Lua-Script-API). And organized your code also also also **CHECK YOUR SPELLING WHEN CODING** it will not works with that read the Tutorial.
 
 # NoteSkin
 ## Creating the NoteSkins code
