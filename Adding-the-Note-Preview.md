@@ -4,7 +4,7 @@
 - GIMP or Photoshop
 - NoteSkin Selector (duh)
 
-# Note
+# _Note_
 Before doing this tutorial you should test if the NoteSkin you downloaded works. By putting the NoteSkin you downloaded on images folder
 and going to song then you press 7 and type the NoteSkin named. If there's something wrong with it choose another NoteSkin, if it's not you can continued. 
 
