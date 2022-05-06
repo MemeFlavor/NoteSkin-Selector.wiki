@@ -10,7 +10,11 @@ also if your adding a note make sure a number is higher after that number. Scrol
 
 <img width="827" alt="Screen Shot 2022-05-06 at 11 51 48 PM" src="https://user-images.githubusercontent.com/101881784/167168254-8c49347a-e40f-43a2-a8b5-d3db67d92eef.png">
 
-Now go to `function onReset` a look the `n` string and replace a high number. Again if you'r adding a NoteSkin make sure it should be higher by counting the preview in the table and add +1 of the number. This is the last part, go to the NoteAssets and NoteAssetsDAD and add the path of the noteskin. And the SplashAssets and SplashAssetsDAD just add `'noteSplashes'` since we don't have NoteSplashes (and also i haven't done the code of the NoteSplashes)
+Now go to `function onReset` a look the `n` string and replace a high number. Again if you'r adding a NoteSkin make sure it should be higher by counting the preview in the table and add +1 of the number. 
+
+<img width="162" alt="Screen Shot 2022-05-07 at 12 04 13 AM" src="https://user-images.githubusercontent.com/101881784/167170268-48d532fc-77a1-4fa4-b33d-5c79bf549109.png">
+
+This is the last part, go to the NoteAssets and NoteAssetsDAD and add the path of the noteskin. And the SplashAssets and SplashAssetsDAD just add `'noteSplashes'` since we don't have NoteSplashes (and also i haven't done the code of the NoteSplashes)
 
 <img width="1024" alt="Screen Shot 2022-05-06 at 11 56 45 PM" src="https://user-images.githubusercontent.com/101881784/167169083-9c8de607-05ad-4265-a6a2-3cc01e9a684b.png">
 
