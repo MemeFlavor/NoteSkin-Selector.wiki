@@ -1,7 +1,20 @@
 # _Note_
 Read this Tutorial **CAREFULLY** also download VSCode or other Programing Languages to make coding easier, also also if you don't how the functions or commands go here [Psych Wiki](https://github.com/ShadowMario/FNF-PsychEngine/wiki/Lua-Script-API). And organized your code also also also **CHECK YOUR SPELLING WHEN CODING** it will not works with that read the Tutorial.
 
-# NoteSkin
+# 8.0 NoteSkin 
+Scroll down until you see a table that says NoteName and NoteNameDAD now add `'preview4'` and `'previewDAD4'`.
+
+<img width="658" alt="Screen Shot 2022-05-06 at 11 47 38 PM" src="https://user-images.githubusercontent.com/101881784/167167589-1a1e697c-e4c3-4bd3-815e-0b59f2af02ea.png">
+
+also if your adding a note make sure a number is higher after that number. Scroll down again slowly until you see the NoteText and NoteTextDAD and a name if should look like this.
+
+<img width="827" alt="Screen Shot 2022-05-06 at 11 51 48 PM" src="https://user-images.githubusercontent.com/101881784/167168254-8c49347a-e40f-43a2-a8b5-d3db67d92eef.png">
+
+Now go to `function onReset` a look the `n` string and replace a high number. Again if you'r adding a NoteSkin make sure it should be higher by counting the preview in the table and add +1 of the number. This is the last part, go to the NoteAssets and NoteAssetsDAD and add the path of the noteskin. And the SplashAssets and SplashAssetsDAD just add `'noteSplashes'` since we don't have NoteSplashes (and also i haven't done the code of the NoteSplashes)
+
+<img width="1024" alt="Screen Shot 2022-05-06 at 11 56 45 PM" src="https://user-images.githubusercontent.com/101881784/167169083-9c8de607-05ad-4265-a6a2-3cc01e9a684b.png">
+
+# 7.5 NoteSkin
 ## Creating the NoteSkins code
 Scroll down until you see the **Note Preview Section** now copy this code it will create the image
 
