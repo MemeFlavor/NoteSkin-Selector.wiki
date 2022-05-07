@@ -6,7 +6,7 @@ Scroll down until you see a table that says NoteName and NoteNameDAD now add `'p
 
 <img width="658" alt="Screen Shot 2022-05-06 at 11 47 38 PM" src="https://user-images.githubusercontent.com/101881784/167167589-1a1e697c-e4c3-4bd3-815e-0b59f2af02ea.png">
 
-also if your adding a note make sure a number is higher after that number. Scroll down again slowly until you see the NoteText and NoteTextDAD and a name if should look like this.
+also if you're adding a note make sure a number is higher after that number. Scroll down again slowly until you see the NoteText and NoteTextDAD and a name if should look like this.
 
 <img width="827" alt="Screen Shot 2022-05-06 at 11 51 48 PM" src="https://user-images.githubusercontent.com/101881784/167168254-8c49347a-e40f-43a2-a8b5-d3db67d92eef.png">
 
@@ -17,6 +17,23 @@ Now go to `function onReset` a look the `n` string and replace a high number. Ag
 This is the last part, go to the NoteAssets and NoteAssetsDAD and add the path of the noteskin. And the SplashAssets and SplashAssetsDAD just add `'noteSplashes'` since we don't have NoteSplashes (and also i haven't done the code of the NoteSplashes)
 
 <img width="1024" alt="Screen Shot 2022-05-06 at 11 56 45 PM" src="https://user-images.githubusercontent.com/101881784/167169083-9c8de607-05ad-4265-a6a2-3cc01e9a684b.png">
+
+# 8.0 PixelSkin
+Its basically the same as before just go to the Pixel tables and add this
+
+<img width="1092" alt="Screen Shot 2022-05-07 at 10 26 48 PM" src="https://user-images.githubusercontent.com/101881784/167258712-eb5553e1-70da-4403-9c6d-0dd234815dbd.png">
+
+As I said before if you're adding a note make sure a number is higher after that number. Now go to the PixelText tables and add the name of it.
+
+<img width="670" alt="Screen Shot 2022-05-07 at 10 26 58 PM" src="https://user-images.githubusercontent.com/101881784/167258908-04efa794-f2ed-4f76-a639-4fb9de34e8f0.png">
+
+Go to `function onReset` and do the same thing as said before.
+
+<img width="162" alt="Screen Shot 2022-05-07 at 10 27 07 PM" src="https://user-images.githubusercontent.com/101881784/167258935-b29d7eca-2ab2-40a4-9f4f-34713a808a1b.png">
+
+Lastly get the Pixel NoteSkin name. Once again we don't have a custom NoteSplash so we set it to default. 
+
+<img width="1134" alt="Screen Shot 2022-05-07 at 10 27 16 PM" src="https://user-images.githubusercontent.com/101881784/167259020-72cf3233-b62f-4802-b358-7c83e9ce4aa0.png">
 
 # 7.5 NoteSkin
 ## Creating the NoteSkins code
