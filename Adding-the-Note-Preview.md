@@ -36,7 +36,7 @@ _Note: to make it easier to capture the note you remove the notes from the BF se
 
 Now once you done that find the image you captured and put it in GIMP or Photoshop and remove **all the background except the Pixel Note**, it should look like this. 
 ***
-![HD pixel notes](https://user-images.githubusercontent.com/101881784/167257743-a45f58de-c646-4f23-8d81-8e2fd28ac2fa.png)
+![HD pixel notes](https://user-images.githubusercontent.com/101881784/167419166-c9e840c8-a31c-4c7a-b672-e925d5ad811e.png)
 ***
 
 Again put it in the pixelUI/noteseen folder.
