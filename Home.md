@@ -12,5 +12,5 @@ Where you can find some epic tutorials
 ### Need help?
 - [Issue](https://github.com/Meme1079/NoteSkin-Selector/issues)
 
-### Want to add a feature of improvement
+### Want to add a feature of improvement on the code?
 - [Pull Request](https://github.com/Meme1079/NoteSkin-Selector/pulls)
