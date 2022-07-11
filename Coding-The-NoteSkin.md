@@ -1,7 +1,7 @@
 # _Note_
 Read this Tutorial **CAREFULLY** also download VSCode or other Programing Languages to make coding easier, also also if you don't how the functions or commands go here [Psych Wiki](https://github.com/ShadowMario/FNF-PsychEngine/wiki/Lua-Script-API). And organized your code also also also **CHECK YOUR SPELLING WHEN CODING** it will not work, with that read the Tutorial.
 
-# Coding the NoteSkin 
+# NoteSkin 
 Now open go to `NoteSkin Selector.lua` and open it. Scroll down to `NoteAssets` and `NoteAssetsDAD` and add you're NoteSkin name 
 
 <img width="922" alt="Screen Shot 2022-07-11 at 8 20 14 PM" src="https://user-images.githubusercontent.com/101881784/178262882-aa3889cb-80a7-430f-816a-dad9190c3c00.png">
@@ -30,7 +30,7 @@ local Nor = 6 -- +1 it (Right)
 ```
 ***
 
-# Coding the PixelSkin
+# PixelSkin
 It's the same as before, go to `PixelAssets` and `PixelAssetsDAD` add you're NoteSkin name 
 
 <img width="893" alt="Screen Shot 2022-07-11 at 8 19 09 PM" src="https://user-images.githubusercontent.com/101881784/178262585-1a123216-7f5a-41c3-bf86-ca35179d483e.png">
