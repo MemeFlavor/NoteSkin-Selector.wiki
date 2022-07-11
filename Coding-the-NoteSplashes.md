@@ -1,4 +1,5 @@
-Coming soon
+# NoteSplash
+WIP
 
 # PixelSplash
-Coming soon
+WIP
