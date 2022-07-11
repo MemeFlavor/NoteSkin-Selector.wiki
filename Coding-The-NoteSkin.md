@@ -1,36 +1,58 @@
 # _Note_
 Read this Tutorial **CAREFULLY** also download VSCode or other Programing Languages to make coding easier, also also if you don't how the functions or commands go here [Psych Wiki](https://github.com/ShadowMario/FNF-PsychEngine/wiki/Lua-Script-API). And organized your code also also also **CHECK YOUR SPELLING WHEN CODING** it will not work, with that read the Tutorial.
 
-# 8.0 NoteSkin 
-Scroll down until you see a table that says NoteName and NoteNameDAD now add `'preview4'` and `'previewDAD4'`.
+# Coding the NoteSkin 
+Now open go to `NoteSkin Selector.lua` and open it. Scroll down to `NoteAssets` and `NoteAssetsDAD` and add you're NoteSkin name 
 
-<img width="658" alt="Screen Shot 2022-05-06 at 11 47 38 PM" src="https://user-images.githubusercontent.com/101881784/167167589-1a1e697c-e4c3-4bd3-815e-0b59f2af02ea.png">
+<img width="922" alt="Screen Shot 2022-07-11 at 8 20 14 PM" src="https://user-images.githubusercontent.com/101881784/178262882-aa3889cb-80a7-430f-816a-dad9190c3c00.png">
 
-also if you're adding a note make sure a number is higher after that number. Scroll down again slowly until you see the NoteText and NoteTextDAD. Type the NoteName and copy this `sn..'` Example: `sn..'NoteName'`
+Example: `ns..'Example_Assets'`
 
-<img width="515" alt="Screen Shot 2022-05-19 at 5 43 42 PM" src="https://user-images.githubusercontent.com/101881784/169264522-28eca4ee-b02e-4f9d-8915-00054bc9f8ee.png">
+***
 
-Now go to `function onReset` a look the `n` string and replace a high number. Again if you'r adding a NoteSkin make sure it should be higher by counting the preview in the table and add +1 of the number. 
+Scroll up until you see `NoteText` and `NoteTextDAD` and add the name you want
 
-<img width="162" alt="Screen Shot 2022-05-07 at 12 04 13 AM" src="https://user-images.githubusercontent.com/101881784/167170268-48d532fc-77a1-4fa4-b33d-5c79bf549109.png">
+<img width="673" alt="Screen Shot 2022-07-11 at 8 06 32 PM" src="https://user-images.githubusercontent.com/101881784/178260469-6279b5ff-dee7-4a43-8ef6-8d2cc157242e.png">
 
-This is the last part, go to the NoteAssets and NoteAssetsDAD and add the name of the NoteSkin. And the SplashAssets and SplashAssetsDAD just add `'noteSplashes'` since we don't have NoteSplashes (and also i haven't done the code of the NoteSplashes)
+Example: `sn..'Example'`
 
-<img width="714" alt="Screen Shot 2022-05-19 at 5 44 06 PM" src="https://user-images.githubusercontent.com/101881784/169264880-8ec3fc9d-777b-4428-a1b9-ef587166309e.png">
+***
 
-# 8.0 PixelSkin
-Its basically the same as before just go to the Pixel tables and add this
+Go to `function onReset()` and you will see on top of it `Nor` short for `Normal`. Count the NoteSkin in `NoteAssets` and `1+` in it
 
-<img width="715" alt="Screen Shot 2022-05-19 at 5 48 38 PM" src="https://user-images.githubusercontent.com/101881784/169265277-12b59f53-86a4-4461-a0e6-17c80b3a5438.png">
+<img width="177" alt="Screen Shot 2022-07-11 at 8 11 37 PM" src="https://user-images.githubusercontent.com/101881784/178261370-9b458cc6-44e8-4dc8-a6d3-685a885bcd99.png">
 
-As I said before if you're adding a note make sure a number is higher after that number. Now go to the PixelText tables and add the name of it.
+Example:
 
-<img width="444" alt="Screen Shot 2022-05-19 at 5 49 34 PM" src="https://user-images.githubusercontent.com/101881784/169265451-db88e3c2-6d70-43a9-be2e-25dc367f609f.png">
+```lua
+local Nor = 5 -- Number of NoteSkin in Normal [Wrong]
+local Nor = 6 -- +1 it (Right)
+```
+***
 
-Go to `function onReset` and do the same thing as said before.
+# Coding the PixelSkin
+It's the same as before, go to `PixelAssets` and `PixelAssetsDAD` add you're NoteSkin name 
 
-<img width="162" alt="Screen Shot 2022-05-07 at 10 27 07 PM" src="https://user-images.githubusercontent.com/101881784/167258935-b29d7eca-2ab2-40a4-9f4f-34713a808a1b.png">
+<img width="893" alt="Screen Shot 2022-07-11 at 8 19 09 PM" src="https://user-images.githubusercontent.com/101881784/178262585-1a123216-7f5a-41c3-bf86-ca35179d483e.png">
 
-Lastly get the Pixel NoteSkin name. Once again we don't have a custom NoteSplash so we set it to default. 
+Example: `ns..'ExamplePixel_Assets'`
 
-<img width="643" alt="Screen Shot 2022-05-19 at 5 51 05 PM" src="https://user-images.githubusercontent.com/101881784/169265753-a1e8123b-b36d-4d8e-b4e8-903e7293aab1.png">
+***
+
+Go to `PixelText` and `PixelTextDAD` and add the name you want
+
+<img width="694" alt="Screen Shot 2022-07-11 at 8 22 01 PM" src="https://user-images.githubusercontent.com/101881784/178263197-2f0cfb06-b3b9-472b-9d33-f697c2494ef9.png">
+
+Example: `sn..'Example but Pixel'`
+
+***
+
+Lastly go to `function onReset()` on Pix short for `Pixel`. Count the NoteSkin in `PixelAssets` and `1+` in it
+
+Example:
+
+```lua
+local Pix = 5 -- Number of NoteSkin in Pixel [Wrong]
+local Pix = 6 -- +1 it (Right)
+```
+
