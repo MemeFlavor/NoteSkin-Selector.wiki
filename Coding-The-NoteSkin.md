@@ -18,7 +18,7 @@ Example: `sn..'Example'`
 
 ***
 
-Go to `function onReset()` and you will see on top of it `Nor` short for `Normal`. Count the NoteSkin in `NoteAssets` and `1+` in it
+Go to `function onReset()` and you will see on top of it `Nor` short for `Normal`. Count the NoteSkin in `NoteAssets` and `1+` it
 
 <img width="177" alt="Screen Shot 2022-07-11 at 8 11 37 PM" src="https://user-images.githubusercontent.com/101881784/178261370-9b458cc6-44e8-4dc8-a6d3-685a885bcd99.png">
 
@@ -47,7 +47,7 @@ Example: `sn..'Example but Pixel'`
 
 ***
 
-Lastly go to `function onReset()` on Pix short for `Pixel`. Count the NoteSkin in `PixelAssets` and `1+` in it
+Lastly go to `function onReset()` on Pix short for `Pixel`. Count the NoteSkin in `PixelAssets` and `1+` it
 
 Example:
 
