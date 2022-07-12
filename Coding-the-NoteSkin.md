@@ -47,7 +47,7 @@ Example: `sn..'Example but Pixel'`
 
 ***
 
-Lastly go to `function onReset()` on Pix short for `Pixel`. Count the NoteSkin in `PixelAssets` and `1+` it
+Lastly go to `function onReset()` on `Pix` short for `Pixel`. Count the NoteSkin in `PixelAssets` and `1+` it
 
 Example:
 
