@@ -1,5 +1,0 @@
-# Normal
-WIP
-
-# Pixel
-WIP
