@@ -1,13 +1,6 @@
-# Welcome to the NoteSkin-Selector wiki! 
+# Welcome to the NoteSkin-Selector Wiki! 
 
 Where you can find some epic tutorials 
-
-# WARNING
-This wiki is in work-in-progress
-
-### Recommended Tutorials
-- [Adding the Note Preview](https://github.com/Meme1079/NoteSkin-Selector/wiki/Adding-the-Note-Preview) 
-- [Coding the NoteSkin](https://github.com/Meme1079/NoteSkin-Selector/wiki/Coding-The-NoteSkin)
 
 ### Don't know how to code in Psych Engine lua?
 - [Psych Wiki](https://github.com/ShadowMario/FNF-PsychEngine/wiki)
