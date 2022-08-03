@@ -1,6 +1,9 @@
 # _Note_
 Read this Tutorial **CAREFULLY** also download VSCode or other Programing Languages to make coding easier, also also if you don't how the functions or commands go here [Psych Wiki](https://github.com/ShadowMario/FNF-PsychEngine/wiki/Lua-Script-API). And organized your code also also also **CHECK YOUR SPELLING WHEN CODING** it will not work, with that read the Tutorial.
 
+# Video
+https://youtu.be/YV61CsTjFd4?t=194
+
 # NoteSkin 
 Now open go to `NoteSkin Selector.lua` and open it. Scroll down to `NoteAssets` and `NoteAssetsDAD` and add you're NoteSkin name 
 
